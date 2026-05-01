@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — TravelPoint</title>
+    <meta name="description" content="Enquire about packages, destinations, or custom itineraries. Includes form validation." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/main.js"></script>
+    <script defer src="js/contact.js"></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">TP</span>
+          <span class="brand-text">TravelPoint</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Toggle menu</span>
+          <span aria-hidden="true" class="nav-toggle-icon"></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu" data-nav-menu>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="destinations.html">Destinations</a>
+          <a class="nav-link" href="packages.html">Packages</a>
+          <a class="nav-link nav-link-cta" href="contact.html" aria-current="page">Enquire</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="page">
+      <section class="page-hero">
+        <div class="container page-hero-inner">
+          <div>
+            <p class="pill">Contact</p>
+            <h1>Tell us what you want. We’ll plan the rest.</h1>
+            <p class="lead">Fill the form and we’ll reply within 24 hours. (Demo form — no backend.)</p>
+          </div>
+          <img class="page-hero-illus" src="assets/images/real/contact-hero.jpg" alt="" aria-hidden="true" />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <form class="form card" id="contact-form" novalidate>
+            <h2 class="card-title">Enquiry form</h2>
+            <p class="muted small">Fields marked * are required.</p>
+
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Full name *</span>
+                <input class="input" name="name" autocomplete="name" required minlength="2" placeholder="Your name" />
+                <span class="field-error" data-error-for="name"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Email *</span>
+                <input class="input" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+                <span class="field-error" data-error-for="email"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Phone</span>
+                <input class="input" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 9xxxx xxxxx" />
+                <span class="field-error" data-error-for="phone"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Travel date *</span>
+                <input class="input" name="date" type="date" required />
+                <span class="field-error" data-error-for="date"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Travellers *</span>
+                <input class="input" name="travellers" type="number" min="1" max="20" value="2" required />
+                <span class="field-error" data-error-for="travellers"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Interested in</span>
+                <select class="select" name="topic">
+                  <option value="package">Package</option>
+                  <option value="destination">Destination</option>
+                  <option value="custom">Custom itinerary</option>
+                </select>
+              </label>
+
+              <label class="field field-wide">
+                <span class="field-label">Destination / Package *</span>
+                <input class="input" name="subject" required placeholder="e.g., Bali Bliss Escape / Manali" />
+                <span class="field-error" data-error-for="subject"></span>
+              </label>
+
+              <label class="field field-wide">
+                <span class="field-label">Message *</span>
+                <textarea class="textarea" name="message" rows="5" required minlength="10" placeholder="Tell us your budget, room preference, and must-do activities…"></textarea>
+                <span class="field-error" data-error-for="message"></span>
+              </label>
+
+              <label class="check field-wide">
+                <input type="checkbox" name="consent" required />
+                <span>I agree to be contacted about this enquiry. *</span>
+              </label>
+              <span class="field-error field-wide" data-error-for="consent"></span>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send enquiry</button>
+              <button class="btn btn-secondary" type="reset">Clear</button>
+            </div>
+
+            <div class="toast" id="form-toast" role="status" aria-live="polite" hidden>
+              <strong>Enquiry saved!</strong>
+              <span class="muted small">This demo stores your message in your browser (localStorage).</span>
+            </div>
+          </form>
+
+          <aside class="side card">
+            <h2 class="card-title">Quick contact</h2>
+            <p class="muted">Prefer a faster response? Use one of these.</p>
+
+            <div class="side-row">
+              <img class="feature-icon" src="assets/images/icon-mail.svg" alt="" aria-hidden="true" />
+              <div>
+                <div class="side-label">Email</div>
+                <a href="mailto:hello@travelpoint.example">hello@travelpoint.example</a>
+              </div>
+            </div>
+
+            <div class="side-row">
+              <img class="feature-icon" src="assets/images/icon-phone.svg" alt="" aria-hidden="true" />
+              <div>
+                <div class="side-label">Phone</div>
+                <a href="tel:+910000000000">+91 00000 00000</a>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3>Office hours</h3>
+            <p class="muted small">Mon–Sat • 9:00–19:00</p>
+
+            <h3>Note</h3>
+            <p class="muted small">
+              This is a front-end demo. To make the form send emails, connect it to a backend or a form service (Netlify Forms,
+              Google Forms, etc.).
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <section class="contact-strip" aria-label="Quick contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <h2 class="contact-title">Prefer WhatsApp / quick call?</h2>
+          <p class="muted">Use the phone number below (demo). You can replace with your real business number.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="tel:+910000000000">Call Now</a>
+            <a class="btn btn-secondary" href="mailto:hello@travelpoint.example">Email Us</a>
+          </div>
+        </div>
+        <div class="contact-mini">
+          <div class="contact-mini-row">
+            <span class="muted small">Phone</span>
+            <a href="tel:+910000000000">+91 00000 00000</a>
+          </div>
+          <div class="contact-mini-row">
+            <span class="muted small">Email</span>
+            <a href="mailto:hello@travelpoint.example">hello@travelpoint.example</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">TP</span>
+            <span class="brand-text">TravelPoint</span>
+          </div>
+          <p class="muted small">Travel planning made simple — curated trips, clear pricing, and reliable support.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@travelpoint.example">hello@travelpoint.example</a></li>
+            <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li class="muted small">Mon–Sat • 9:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span class="muted small">© <span data-year></span> TravelPoint. All rights reserved.</span>
+      </div>
+    </footer>
+  </body>
+</html>

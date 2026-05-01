@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TravelPoint — Travel Beyond Borders</title>
+    <meta
+      name="description"
+      content="TravelPoint is a modern travel agency website with curated destinations, flexible packages, and quick enquiries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">TP</span>
+          <span class="brand-text">TravelPoint</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Toggle menu</span>
+          <span aria-hidden="true" class="nav-toggle-icon"></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu" data-nav-menu>
+          <a class="nav-link" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="destinations.html">Destinations</a>
+          <a class="nav-link" href="packages.html">Packages</a>
+          <button class="nav-link nav-link-book" type="button" data-open-booking data-subject="Booking request">Book Now</button>
+          <button class="nav-link nav-link-cta" type="button" data-open-booking data-subject="General enquiry">Enquire</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="pill">New season deals • curated escapes</p>
+            <h1>Travel beyond borders with confidence.</h1>
+            <p class="lead">
+              Discover handpicked destinations, transparent pricing, and support that stays with you from planning to landing.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="packages.html">Explore Packages</a>
+              <a class="btn btn-ghost" href="destinations.html">Browse Destinations</a>
+            </div>
+            <div class="hero-metrics" role="list">
+              <div class="metric" role="listitem">
+                <span class="metric-value">120+</span>
+                <span class="metric-label">Trips planned</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric-value">4.8/5</span>
+                <span class="metric-label">Avg. reviews</span>
+              </div>
+              <div class="metric" role="listitem">
+                <span class="metric-value">24/7</span>
+                <span class="metric-label">Support</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-slider" data-hero-slider aria-label="Featured trip photos">
+              <div class="hero-slides" data-hero-slides>
+                <figure class="hero-slide is-active" data-hero-slide>
+                  <img class="hero-slide-img" src="assets/images/real/hero-plane.jpg" alt="Airplane wing above clouds" />
+                </figure>
+                <figure class="hero-slide" data-hero-slide>
+                  <img
+                    class="hero-slide-img"
+                    src="assets/images/real/about-team.jpg"
+                    alt="Bali beach photo"
+                  />
+                </figure>
+                <figure class="hero-slide" data-hero-slide>
+                  <img class="hero-slide-img" src="assets/images/real/destination-coral-bays.jpg" alt="Manali mountain photo" />
+                </figure>
+              </div>
+
+              <button class="hero-slider-btn hero-slider-prev" type="button" data-hero-prev aria-label="Previous slide">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <button class="hero-slider-btn hero-slider-next" type="button" data-hero-next aria-label="Next slide">
+                <span aria-hidden="true">›</span>
+              </button>
+
+              <div class="hero-slider-dots" role="tablist" aria-label="Slide selection" data-hero-dots>
+                <button class="hero-dot is-active" type="button" role="tab" aria-selected="true" data-hero-dot>1</button>
+                <button class="hero-dot" type="button" role="tab" aria-selected="false" data-hero-dot>2</button>
+                <button class="hero-dot" type="button" role="tab" aria-selected="false" data-hero-dot>3</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Featured destinations</h2>
+            <p class="muted">A few crowd favorites to start your search.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <img class="card-img" src="assets/images/real/destination-bali.jpg" alt="Bali beach photo" />
+              <div class="card-body">
+                <h3 class="card-title">Bali</h3>
+                <p class="card-text">Beach clubs, temples, and island sunsets.</p>
+                <div class="card-meta">
+                  <span class="tag">Beach</span>
+                  <span class="tag tag-soft">4–6 days</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="assets/images/real/destination-manali.jpg" alt="Manali mountain photo" />
+              <div class="card-body">
+                <h3 class="card-title">Manali</h3>
+                <p class="card-text">Snow views, cafés, and mountain adventures.</p>
+                <div class="card-meta">
+                  <span class="tag">Mountain</span>
+                  <span class="tag tag-soft">5–8 days</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="assets/images/real/destination-thailand.jpg" alt="Thailand beach photo" />
+              <div class="card-body">
+                <h3 class="card-title">Thailand</h3>
+                <p class="card-text">Island hopping, markets, and street food.</p>
+                <div class="card-meta">
+                  <span class="tag">Beach</span>
+                  <span class="tag tag-soft">3–5 days</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="section-actions">
+            <a class="btn btn-secondary" href="destinations.html">Search all destinations</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Why TravelPoint</h2>
+            <p class="muted">Modern planning with old-school care.</p>
+          </div>
+          <div class="features">
+            <div class="feature">
+              <img class="feature-icon" src="assets/images/icon-shield.svg" alt="" aria-hidden="true" />
+              <h3>Transparent pricing</h3>
+              <p>No hidden charges — you see exactly what’s included.</p>
+            </div>
+            <div class="feature">
+              <img class="feature-icon" src="assets/images/icon-route.svg" alt="" aria-hidden="true" />
+              <h3>Curated itineraries</h3>
+              <p>Balanced days, reliable stays, and local experiences.</p>
+            </div>
+            <div class="feature">
+              <img class="feature-icon" src="assets/images/icon-chat.svg" alt="" aria-hidden="true" />
+              <h3>Fast support</h3>
+              <p>Quick changes, urgent assistance, and friendly guidance.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div>
+            <h2>Top packages this week</h2>
+            <p class="muted">
+              Pick a package and we’ll tailor dates, hotels, and add-ons for your group.
+            </p>
+            <div class="package-mini">
+              <div class="package-mini-row">
+                <div>
+                  <strong>Weekend City Sprint</strong>
+                  <div class="muted small">3 days • flights optional</div>
+                </div>
+                <div class="price">From ₹14,999</div>
+              </div>
+              <div class="package-mini-row">
+                <div>
+                  <strong>Coastal Chill Break</strong>
+                  <div class="muted small">5 days • breakfast included</div>
+                </div>
+                <div class="price">From ₹29,999</div>
+              </div>
+              <div class="package-mini-row">
+                <div>
+                  <strong>Highland Adventure</strong>
+                  <div class="muted small">7 days • guided hikes</div>
+                </div>
+                <div class="price">From ₹42,999</div>
+              </div>
+            </div>
+            <div class="section-actions">
+              <a class="btn btn-primary" href="packages.html">View packages</a>
+              <a class="btn btn-ghost" href="contact.html">Get a custom quote</a>
+            </div>
+          </div>
+
+          <aside class="quote-card" aria-label="Customer testimonial">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <p class="quote-text">
+              Our itinerary was perfectly paced. The hotel picks were great, and the support team answered instantly.
+            </p>
+            <div class="quote-author">
+              <img class="avatar" src="assets/images/real/avatar-1.jpg" alt="" aria-hidden="true" />
+              <div>
+                <div class="quote-name">Riya S.</div>
+                <div class="muted small">Family trip • 6 days</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section cta">
+        <div class="container cta-inner">
+          <div>
+            <h2>Ready to plan your next journey?</h2>
+            <p class="muted">Tell us your budget and dates — we’ll respond within 24 hours.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contact.html">Enquire Now</a>
+            <a class="btn btn-secondary" href="destinations.html">See destinations</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="contact-strip" aria-label="Quick contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <h2 class="contact-title">Have a question before booking?</h2>
+          <p class="muted">Message us with your dates and budget — we’ll reply within 24 hours.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="contact.html">Contact Us</a>
+            <a class="btn btn-secondary" href="tel:+910000000000">Call: +91 00000 00000</a>
+          </div>
+        </div>
+        <div class="contact-mini">
+          <div class="contact-mini-row">
+            <span class="muted small">Email</span>
+            <a href="mailto:hello@travelpoint.example">hello@travelpoint.example</a>
+          </div>
+          <div class="contact-mini-row">
+            <span class="muted small">Hours</span>
+            <span>Mon–Sat • 9:00–19:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">TP</span>
+            <span class="brand-text">TravelPoint</span>
+          </div>
+          <p class="muted small">Travel planning made simple — curated trips, clear pricing, and reliable support.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@travelpoint.example">hello@travelpoint.example</a></li>
+            <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li class="muted small">Mon–Sat • 9:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span class="muted small">© <span data-year></span> TravelPoint. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <div class="modal" data-booking-modal hidden>
+      <div class="modal-backdrop" data-booking-close tabindex="-1" aria-hidden="true"></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+        <div class="modal-head">
+          <div>
+            <div class="modal-kicker">Booking form</div>
+            <h2 class="modal-title" id="booking-title">Book your trip</h2>
+            <p class="muted small">Fill this form to place a booking request.</p>
+          </div>
+          <button class="modal-close" type="button" data-booking-close aria-label="Close form">Ã—</button>
+        </div>
+
+        <form class="form modal-form" data-booking-form>
+          <label class="field">
+            <span class="field-label">Package / Destination</span>
+            <input class="input" name="subject" required placeholder="e.g., Bali Bliss Escape" />
+          </label>
+
+          <div class="form-grid">
+            <label class="field">
+              <span class="field-label">Full name</span>
+              <input class="input" name="name" required placeholder="Your name" />
+            </label>
+            <label class="field">
+              <span class="field-label">Phone</span>
+              <input class="input" name="phone" required placeholder="+91 XXXXX XXXXX" inputmode="tel" />
+            </label>
+            <label class="field">
+              <span class="field-label">Travel date</span>
+              <input class="input" name="date" placeholder="Preferred start date" />
+            </label>
+            <label class="field">
+              <span class="field-label">Travellers</span>
+              <select class="select" name="travellers">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5+">5+</option>
+              </select>
+            </label>
+            <label class="field field-wide">
+              <span class="field-label">Notes</span>
+              <textarea class="textarea" name="message" placeholder="Hotel preference, budget, pick-up city, etc."></textarea>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Confirm booking</button>
+            <button class="btn btn-secondary" type="button" data-booking-close>Cancel</button>
+          </div>
+
+          <div class="toast" data-booking-toast hidden>
+            <strong>Sent!</strong>
+            <div class="muted small">Weâ€™ll contact you shortly.</div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

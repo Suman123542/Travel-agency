@@ -1,0 +1,22 @@
+Replace the images in this folder with your own photos (for example, photos you downloaded or took yourself).
+
+Keep the SAME filenames below so the website works without any code changes:
+
+- hero-plane.jpg
+- packages-plane.jpg
+- destinations-hero.jpg
+- about-team.jpg
+- contact-hero.jpg
+
+- destination-azure-coast.jpg
+- destination-mist-peaks.jpg
+- destination-neon-metro.jpg
+- destination-coral-bays.jpg
+- destination-old-town-alleys.jpg
+- destination-wild-ridge.jpg
+
+- avatar-1.jpg
+- avatar-2.jpg
+- avatar-3.jpg
+- avatar-4.jpg
+

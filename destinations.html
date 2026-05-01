@@ -1,0 +1,245 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Destinations — TravelPoint</title>
+    <meta name="description" content="Browse destinations with search and filters: beach, mountain, city and adventure." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/main.js"></script>
+    <script defer src="js/destinations.js"></script>
+  </head>
+  <body data-page="destinations">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">TP</span>
+          <span class="brand-text">TravelPoint</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Toggle menu</span>
+          <span aria-hidden="true" class="nav-toggle-icon"></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu" data-nav-menu>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="destinations.html" aria-current="page">Destinations</a>
+          <a class="nav-link" href="packages.html">Packages</a>
+          <button class="nav-link nav-link-book" type="button" data-open-booking data-subject="Booking request">Book Now</button>
+          <button class="nav-link nav-link-cta" type="button" data-open-booking data-subject="General enquiry">Enquire</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="page">
+      <section class="page-hero">
+        <div class="container page-hero-inner">
+          <div>
+            <p class="pill">Destinations</p>
+            <h1>The journey is the destination</h1>
+            <p class="lead">Always remember that your present situation is not your final destination. The best is yet to come</p>
+          </div>
+          <img class="page-hero-illus" src="assets/images/real/destinations-hero.jpg" alt="" aria-hidden="true" />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filters filters-styles" aria-label="Destination filters">
+            <div class="filter-chips" role="list" aria-label="Trip styles">
+              <button class="chip is-active" type="button" data-style-filter="all" role="listitem">All</button>
+              <button class="chip" type="button" data-style-filter="beach" role="listitem">&#127958; Beach</button>
+              <button class="chip" type="button" data-style-filter="adventure" role="listitem">&#127956; Adventure</button>
+              <button class="chip" type="button" data-style-filter="cultural" role="listitem">&#127963; Cultural</button>
+              <button class="chip" type="button" data-style-filter="luxury" role="listitem">&#128142; Luxury</button>
+              <button class="chip" type="button" data-style-filter="wildlife" role="listitem">&#129409; Wildlife</button>
+            </div>
+
+            <label class="field field-search">
+              <span class="field-label">Search</span>
+              <input id="dest-search" class="input" type="search" placeholder="Search destinations..." />
+            </label>
+          </div>
+
+          <div class="result-bar">
+            <div class="muted small" id="dest-count" aria-live="polite"></div>
+            <a class="btn btn-ghost btn-sm" href="contact.html">Need suggestions?</a>
+          </div>
+
+          <div class="cards" id="dest-list" aria-label="Destination list"></div>
+          <div class="empty" id="dest-empty" hidden>
+            <h3>No matches found</h3>
+            <p class="muted">Try clearing filters or searching a shorter keyword.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Destination gallery</h2>
+            <p class="muted">
+              Recent traveller moments and city snapshots (demo images). Replace these with your real customer photos.
+            </p>
+          </div>
+
+          <div class="gallery-grid" aria-label="Gallery">
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-bali.jpg" alt="Bali view" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-thailand.jpg" alt="Thailand view" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-maldives.jpg" alt="Maldives view" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-dubai.jpg" alt="Paris city view" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-ladakh.jpg" alt="Traveller photo" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-jaipur.jpg" alt="Traveller photo" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-kashmir.jpg" alt="Traveller photo" loading="lazy" />
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/real/destination-manali.jpg" alt="Traveller photo" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="contact-strip" aria-label="Quick contact">
+      <div class="container contact-strip-inner">
+        <div>
+          <h2 class="contact-title">Can’t decide a destination?</h2>
+          <p class="muted">Tell us your budget and travel dates — we’ll recommend options.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="contact.html">Ask for Suggestions</a>
+            <a class="btn btn-secondary" href="packages.html">Browse Packages</a>
+          </div>
+        </div>
+        <div class="contact-mini">
+          <div class="contact-mini-row">
+            <span class="muted small">Email</span>
+            <a href="mailto:hello@travelpoint.example">hello@travelpoint.example</a>
+          </div>
+          <div class="contact-mini-row">
+            <span class="muted small">Phone</span>
+            <a href="tel:+910000000000">+91 00000 00000</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">TP</span>
+            <span class="brand-text">TravelPoint</span>
+          </div>
+          <p class="muted small">Travel planning made simple — curated trips, clear pricing, and reliable support.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@travelpoint.example">hello@travelpoint.example</a></li>
+            <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li class="muted small">Mon–Sat • 9:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span class="muted small">© <span data-year></span> TravelPoint. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <div class="modal" data-booking-modal hidden>
+      <div class="modal-backdrop" data-booking-close tabindex="-1" aria-hidden="true"></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+        <div class="modal-head">
+          <div>
+            <div class="modal-kicker">Booking form</div>
+            <h2 class="modal-title" id="booking-title">Book your trip</h2>
+            <p class="muted small">Fill this form to place a booking request.</p>
+          </div>
+          <button class="modal-close" type="button" data-booking-close aria-label="Close form">Ã—</button>
+        </div>
+
+        <form class="form modal-form" data-booking-form>
+          <label class="field">
+            <span class="field-label">Package / Destination</span>
+            <input class="input" name="subject" required placeholder="e.g., Bali Bliss Escape" />
+          </label>
+
+          <div class="form-grid">
+            <label class="field">
+              <span class="field-label">Full name</span>
+              <input class="input" name="name" required placeholder="Your name" />
+            </label>
+            <label class="field">
+              <span class="field-label">Phone</span>
+              <input class="input" name="phone" required placeholder="+91 XXXXX XXXXX" inputmode="tel" />
+            </label>
+            <label class="field">
+              <span class="field-label">Travel date</span>
+              <input class="input" name="date" placeholder="Preferred start date" />
+            </label>
+            <label class="field">
+              <span class="field-label">Travellers</span>
+              <select class="select" name="travellers">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5+">5+</option>
+              </select>
+            </label>
+            <label class="field field-wide">
+              <span class="field-label">Notes</span>
+              <textarea class="textarea" name="message" placeholder="Hotel preference, budget, pick-up city, etc."></textarea>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Confirm booking</button>
+            <button class="btn btn-secondary" type="button" data-booking-close>Cancel</button>
+          </div>
+
+          <div class="toast" data-booking-toast hidden>
+            <strong>Sent!</strong>
+            <div class="muted small">Weâ€™ll contact you shortly.</div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+
